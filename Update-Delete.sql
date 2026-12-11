@@ -20,3 +20,28 @@ where ProductID = 78;
  SELECT *
  from products
  join suppliers on products.SupplierID = suppliers.SupplierID;
+
+/*
+ 4. Raise the price of your new product by 15%
+ */
+ UPDATE products
+ SET UnitPrice = 11.50
+ where ProductID = 78;
+
+/*
+ 5.List the products and prices of all products from that supplier.
+ */
+SELECT ProductName, UnitPrice
+from products
+join suppliers on products.SupplierID = suppliers.SupplierID
+where suppliers.SupplierID = 30;
+
+/*
+ 6.Delete the new product.
+ */
+ DELETE FROM products
+ where ProductID = 78;
+
+/*
+ 7.Delete the new supplier.
+ */
