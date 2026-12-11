@@ -45,3 +45,9 @@ where suppliers.SupplierID = 30;
 /*
  7.Delete the new supplier.
  */
+ DELETE FROM suppliers
+ where SupplierID = 30;
+
+/*
+
+ */
