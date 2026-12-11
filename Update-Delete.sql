@@ -49,5 +49,13 @@ where suppliers.SupplierID = 30;
  where SupplierID = 30;
 
 /*
-
+8.List all products.
  */
+ SELECT *
+ FROM products;
+
+/*
+ 9. List all suppliers.
+ */
+ SELECT *
+ FROM suppliers;
